@@ -1,4 +1,4 @@
-@import url('https://fonts.googleapis.com/css2?family=Aref+Ruqaa:wght@400;700&family=Cairo:wght@400;600&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Lemonada:wght@400;600;700&display=swap');
 
 * {
   box-sizing: border-box;
@@ -10,9 +10,9 @@ body {
   align-items: center;
   padding: 20px;
   margin: 0;
-  font-family: 'Cairo', sans-serif;
-  background-color: #f0f0f0;
-  color: #1e293b;
+  font-family: 'Lemonada', cursive, sans-serif;
+  background-color: #ffffff;
+  color: #111111;
   direction: rtl;
   text-align: right;
 }
@@ -21,8 +21,8 @@ body {
   width: 90vw;
   max-width: 600px;
   margin-bottom: 14px;
-  background: #ffffff;
-  border: 1px solid #cbd5e1;
+  background-color: #ffffff;
+  border: 1px solid #d4d4d4;
   border-radius: 10px;
   padding: 12px 14px;
   display: flex;
@@ -42,8 +42,10 @@ body {
   flex: 1;
   min-width: 180px;
   padding: 7px 10px;
-  border: 1px solid #cbd5e1;
+  border: 1px solid #d4d4d4;
   border-radius: 6px;
+  background-color: #ffffff;
+  color: #111111;
   font-family: inherit;
   font-size: 14px;
 }
@@ -51,9 +53,9 @@ body {
 button,
 .upload-label {
   padding: 7px 12px;
-  border: 1px solid #2563eb;
-  background-color: #2563eb;
-  color: #ffffff;
+  border: 1px solid #111111;
+  background-color: #ffffff;
+  color: #111111;
   border-radius: 6px;
   font-family: inherit;
   font-size: 14px;
@@ -62,13 +64,15 @@ button,
 
 button:hover,
 .upload-label:hover {
-  background-color: #1d4ed8;
+  background-color: #ffffff;
+  border-color: #000000;
 }
 
 .hint {
   margin: 0;
   font-size: 13px;
-  color: #475569;
+  color: #333333;
+  background-color: #ffffff;
 }
 
 .notebook {
@@ -78,11 +82,11 @@ button:hover,
   background-color: #ffffff;
   background-image: repeating-linear-gradient(
     transparent,
-    transparent 33px,
-    #cbd5e1 33px,
-    #cbd5e1 34px
+    transparent 35px,
+    #d4d4d4 35px,
+    #d4d4d4 36px
   );
-  border: 1px solid #94a3b8;
+  border: 1px solid #b5b5b5;
   border-radius: 6px;
   padding: 20px;
   overflow-y: auto;
@@ -90,11 +94,12 @@ button:hover,
   /* يسمح بالتمرير العمودي افتراضياً ويُعطَّل أثناء السحب الأفقي لإظهار النص */
   touch-action: pan-y;
 
-  font-family: 'Aref Ruqaa', 'Cairo', cursive;
-  font-size: 24px;
+  font-family: 'Lemonada', cursive, sans-serif;
+  font-size: 22px;
   font-weight: 400;
-  line-height: 34px;
+  line-height: 36px;
   letter-spacing: 0.3px;
+  color: #111111;
   white-space: pre-wrap;
   direction: rtl;
   text-align: right;
