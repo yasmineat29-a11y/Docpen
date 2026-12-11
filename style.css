@@ -1,0 +1,101 @@
+@import url('https://fonts.googleapis.com/css2?family=Aref+Ruqaa:wght@400;700&family=Cairo:wght@400;600&display=swap');
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 20px;
+  margin: 0;
+  font-family: 'Cairo', sans-serif;
+  background-color: #f0f0f0;
+  color: #1e293b;
+  direction: rtl;
+  text-align: right;
+}
+
+.controls {
+  width: 90vw;
+  max-width: 600px;
+  margin-bottom: 14px;
+  background: #ffffff;
+  border: 1px solid #cbd5e1;
+  border-radius: 10px;
+  padding: 12px 14px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.file-row,
+#search-box {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  align-items: center;
+}
+
+#search-input {
+  flex: 1;
+  min-width: 180px;
+  padding: 7px 10px;
+  border: 1px solid #cbd5e1;
+  border-radius: 6px;
+  font-family: inherit;
+  font-size: 14px;
+}
+
+button,
+.upload-label {
+  padding: 7px 12px;
+  border: 1px solid #2563eb;
+  background-color: #2563eb;
+  color: #ffffff;
+  border-radius: 6px;
+  font-family: inherit;
+  font-size: 14px;
+  cursor: pointer;
+}
+
+button:hover,
+.upload-label:hover {
+  background-color: #1d4ed8;
+}
+
+.hint {
+  margin: 0;
+  font-size: 13px;
+  color: #475569;
+}
+
+.notebook {
+  width: 90vw;
+  max-width: 600px;
+  height: 70vh;
+  background-color: #ffffff;
+  background-image: repeating-linear-gradient(
+    transparent,
+    transparent 33px,
+    #cbd5e1 33px,
+    #cbd5e1 34px
+  );
+  border: 1px solid #94a3b8;
+  border-radius: 6px;
+  padding: 20px;
+  overflow-y: auto;
+
+  /* يسمح بالتمرير العمودي افتراضياً ويُعطَّل أثناء السحب الأفقي لإظهار النص */
+  touch-action: pan-y;
+
+  font-family: 'Aref Ruqaa', 'Cairo', cursive;
+  font-size: 24px;
+  font-weight: 400;
+  line-height: 34px;
+  letter-spacing: 0.3px;
+  white-space: pre-wrap;
+  direction: rtl;
+  text-align: right;
+}
