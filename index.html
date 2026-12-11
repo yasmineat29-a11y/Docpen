@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link rel="stylesheet" href="style.css" />
+  <title>InkFlow RTL — دفتر المستندات العربي</title>
+</head>
+<body>
+  <div class="controls">
+    <div class="file-row">
+      <label for="doc-upload" class="upload-label">اختر مستنداً (TXT / HTML / DOC)</label>
+      <input type="file" id="doc-upload" accept=".txt,.html,.htm,.doc,text/plain,text/html" />
+      <button type="button" id="sample-btn">نص تجريبي</button>
+    </div>
+
+    <div id="search-box">
+      <input type="text" id="search-input" placeholder="ابحث عن كلمة للانتقال إليها..." />
+      <button type="button" id="search-btn">انتقال</button>
+    </div>
+
+    <p class="hint">
+      ارفع مستنداً أو اضغط "نص تجريبي"، ثم اسحب بإصبعك داخل الدفتر (يمين ← يسار) لإظهار النص تدريجياً.
+    </p>
+  </div>
+
+  <div class="notebook" id="notebook" dir="rtl" lang="ar">
+    <div id="handwriting-output"></div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
